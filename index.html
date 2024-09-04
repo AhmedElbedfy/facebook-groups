@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+
+    <meta name="description"
+        content="Elevate your Facebook groups with engaging content and effective management. Join our communities for laptops, Asus users, and entrepreneurs in Egypt.">
+    <meta name="keywords"
+        content="Facebook groups, content creation, group management, laptops, Asus, entrepreneurs, Egypt">
+    <meta name="author" content="Ahmed Khaled Elbedfy">
+
+    <title>Ahmed K. Elbedfy - Facebook Groups Manager & Content Creator</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Ahmed K. Elbedfy</h1>
+        <p>Facebook Groups Manager & Content Creator</p>
+
+    </header>
+
+
+    <section id="about">
+        <h2>Welcome to Ahmed K. Elbedfy's Digital Hub!</h2>
+        <p>Are you looking to elevate your Facebook groups with engaging content and effective management? You’ve come
+            to the right place!</p>
+    </section>
+
+    <section id="showcase">
+        <h2>Featured Facebook Groups</h2>
+        <div class="group">
+            <img src="images/laptops-community.png" alt="Egypt Laptops Community" class="group-image">
+            <h3>Egypt Laptops Community 🇪🇬</h3>
+            <p>A community for enthusiasts and users of laptops in Egypt. Share tips, ask questions, and discuss all
+                things laptops!</p>
+            <a href="https://www.facebook.com/groups/egypt.laptop.community/" target="_blank">Join Group</a>
+        </div>
+        <div class="group">
+            <img src="images/asus-community.png" alt="Asus Community in Egypt" class="group-image">
+            <h3>Asus Community in Egypt 🇪🇬</h3>
+            <p>A dedicated space for Asus users in Egypt. Get the latest updates, support, and connect with other Asus
+                fans.</p>
+            <a href="https://www.facebook.com/groups/asus.egypt" target="_blank">Join Group</a>
+        </div>
+        <div class="group">
+            <img src="images/egypt-entrepreneurs-society.png" alt="Egypt Entrepreneurs Society" class="group-image">
+            <h3>Egypt Entrepreneurs Society</h3>
+            <p>A group for entrepreneurs in Egypt to share ideas, network, and collaborate on business ventures.</p>
+            <a href="https://www.facebook.com/groups/EgyptEntrepreneursSociety/" target="_blank">Join Group</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Why Choose Me?</h2>
+        <div class="service">
+            <h3>Expert Facebook Groups Management</h3>
+            <ul>
+                <li>Strategic Growth</li>
+                <li>Community Building</li>
+                <li>Moderation & Support</li>
+            </ul>
+        </div>
+        <div class="service">
+            <h3>Creative Content Creation</h3>
+            <ul>
+                <li>Compelling Posts</li>
+                <li>Visual Excellence</li>
+                <li>Content Planning</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <p>Ready to take your Facebook group to the next level? Let’s discuss how I can help you achieve your goals!</p>
+        <ul>
+            <li>Email: <a href="mailto:ahmed.khaled.hussain@gmail.com">ahmed.khaled.hussain@gmail.com</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/ahmedelbedfy/" target="_blank">AhmedElbedfy</a></li>
+        </ul>
+        <p>Follow me on Social Media:</p>
+        <ul>
+            <li><a href="https://www.facebook.com/A.Elbedfy/" target="_blank">Facebook</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Ahmed K. Elbedfy. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sections = document.querySelectorAll('section');
+            const options = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, options);
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
