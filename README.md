@@ -69,3 +69,12 @@ python3 -m http.server 8000
 ---
 
 <p align="center">© 2024–2026 Ahmed K. Elbedfy</p>
+
+## Visitor stats
+
+Visits are counted with **GoatCounter**, in the same dashboard as Ahmed's other sites (<https://ahmedelbedfy.goatcounter.com>), under the path `/facebook-groups/`. One script tag sits at the end of `index.html`.
+
+- **Privacy:** no cookies and no unique IDs are stored in the visitor's browser.
+- **Bots:** GoatCounter ignores bots that say they are bots. A bot disguised as a normal browser can still be counted.
+- **Outbound calls:** `https://gc.zgo.at/count.js` (script) and `https://ahmedelbedfy.goatcounter.com/count` (count). If a Content-Security-Policy is added, allow `script-src https://gc.zgo.at` and `connect-src`/`img-src https://ahmedelbedfy.goatcounter.com`.
+- **Remove:** delete the script tag from `index.html`.
